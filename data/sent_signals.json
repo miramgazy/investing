@@ -127,6 +127,14 @@
     "ticker": "SECTORS",
     "title": "Sector rotation: Industrials +3.8%, Financials -1.6%"
   },
+  "volatility_SECTORS_2026-12-04_124bdfce2d6b": {
+    "expires_at": 1797024224.2655745,
+    "sent_at": "2026-12-04T21:23:44.265564",
+    "severity": "low",
+    "signal_type": "volatility",
+    "ticker": "SECTORS",
+    "title": "Sector rotation: Industrials +2.2%, Communications -1.1%"
+  },
   "volatility_SECTORS_2026-12-04_d57e10084290": {
     "expires_at": 1796979179.6617568,
     "sent_at": "2026-12-04T08:52:59.661747",
@@ -134,6 +142,14 @@
     "signal_type": "volatility",
     "ticker": "SECTORS",
     "title": "Sector rotation: Technology +4.3%, Consumer Staples -1.1%"
+  },
+  "volatility_^VIX_2026-12-04_12ba709151cc": {
+    "expires_at": 1797024224.0172405,
+    "sent_at": "2026-12-04T21:23:44.017232",
+    "severity": "medium",
+    "signal_type": "volatility",
+    "ticker": "^VIX",
+    "title": "VIX = 21.8 (порог 25)"
   },
   "volatility_^VIX_2026-12-04_46c3af7a2f66": {
     "expires_at": 1796979179.5312796,
