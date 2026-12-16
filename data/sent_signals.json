@@ -1,12 +1,4 @@
 {
-  "volatility_SECTORS_2026-12-08_b06dd048e2d6": {
-    "expires_at": 1797378971.2706754,
-    "sent_at": "2026-12-08T23:56:11.270665",
-    "severity": "low",
-    "signal_type": "volatility",
-    "ticker": "SECTORS",
-    "title": "Sector rotation: Communications +1.1%, Consumer Discretionary -3.4%"
-  },
   "volatility_SECTORS_2026-12-10_8be0187792a6": {
     "expires_at": 1797479856.132819,
     "sent_at": "2026-12-10T03:57:36.132812",
@@ -34,6 +26,14 @@
   "volatility_SECTORS_2026-12-15_dd7ae0559196": {
     "expires_at": 1797935734.4779031,
     "sent_at": "2026-12-15T10:35:34.477893",
+    "severity": "low",
+    "signal_type": "volatility",
+    "ticker": "SECTORS",
+    "title": "Sector rotation: Real Estate +-1.2%, Energy -7.0%"
+  },
+  "volatility_SECTORS_2026-12-16_f2e207434e41": {
+    "expires_at": 1798006869.8644936,
+    "sent_at": "2026-12-16T06:21:09.864482",
     "severity": "low",
     "signal_type": "volatility",
     "ticker": "SECTORS",
