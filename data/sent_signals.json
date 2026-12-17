@@ -39,6 +39,14 @@
     "ticker": "SECTORS",
     "title": "Sector rotation: Real Estate +-1.2%, Energy -7.0%"
   },
+  "volatility_SECTORS_2026-12-17_994767732a3d": {
+    "expires_at": 1798152059.5070634,
+    "sent_at": "2026-12-17T22:40:59.507053",
+    "severity": "low",
+    "signal_type": "volatility",
+    "ticker": "SECTORS",
+    "title": "Sector rotation: Technology +6.0%, Materials -2.8%"
+  },
   "volatility_SECTORS_2026-12-17_deb1709e1dfa": {
     "expires_at": 1798136051.3315284,
     "sent_at": "2026-12-17T18:14:11.331517",
