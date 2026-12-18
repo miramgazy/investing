@@ -54,5 +54,13 @@
     "signal_type": "volatility",
     "ticker": "SECTORS",
     "title": "Sector rotation: Technology +9.1%, Healthcare -0.1%"
+  },
+  "volatility_SECTORS_2026-12-18_6fe9c0c55074": {
+    "expires_at": 1798235459.5438378,
+    "sent_at": "2026-12-18T21:50:59.543826",
+    "severity": "low",
+    "signal_type": "volatility",
+    "ticker": "SECTORS",
+    "title": "Sector rotation: Technology +9.8%, Materials -0.3%"
   }
 }
