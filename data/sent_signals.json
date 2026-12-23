@@ -62,5 +62,13 @@
     "signal_type": "volatility",
     "ticker": "SECTORS",
     "title": "Sector rotation: Energy +7.5%, Consumer Staples 0.1%"
+  },
+  "volatility_SECTORS_2026-12-23_ae11d60103f2": {
+    "expires_at": 1798589534.841061,
+    "sent_at": "2026-12-23T00:12:14.841050",
+    "severity": "low",
+    "signal_type": "volatility",
+    "ticker": "SECTORS",
+    "title": "Sector rotation: Energy +7.4%, Consumer Staples 0.3%"
   }
 }
