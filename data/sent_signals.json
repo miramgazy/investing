@@ -1,12 +1,4 @@
 {
-  "volatility_SECTORS_2026-12-17_994767732a3d": {
-    "expires_at": 1798152059.5070634,
-    "sent_at": "2026-12-17T22:40:59.507053",
-    "severity": "low",
-    "signal_type": "volatility",
-    "ticker": "SECTORS",
-    "title": "Sector rotation: Technology +6.0%, Materials -2.8%"
-  },
   "volatility_SECTORS_2026-12-18_0479da82581c": {
     "expires_at": 1798221573.2046888,
     "sent_at": "2026-12-18T17:59:33.204677",
