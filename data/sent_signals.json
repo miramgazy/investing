@@ -1,12 +1,4 @@
 {
-  "volatility_SECTORS_2026-12-21_76a05f999b6a": {
-    "expires_at": 1798493353.2145276,
-    "sent_at": "2026-12-21T21:29:13.214513",
-    "severity": "low",
-    "signal_type": "volatility",
-    "ticker": "SECTORS",
-    "title": "Sector rotation: Technology +10.9%, Consumer Staples -0.7%"
-  },
   "volatility_SECTORS_2026-12-22_ec4362b120f1": {
     "expires_at": 1798573807.7340622,
     "sent_at": "2026-12-22T19:50:07.734049",
@@ -54,5 +46,13 @@
     "signal_type": "volatility",
     "ticker": "SECTORS",
     "title": "Sector rotation: Communications +3.5%, Technology -0.4%"
+  },
+  "volatility_SECTORS_2026-12-28_596895c2bc1c": {
+    "expires_at": 1799104388.4070437,
+    "sent_at": "2026-12-28T23:13:08.407035",
+    "severity": "low",
+    "signal_type": "volatility",
+    "ticker": "SECTORS",
+    "title": "Sector rotation: Energy +2.9%, Technology -0.7%"
   }
 }
